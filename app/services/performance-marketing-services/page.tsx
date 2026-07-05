@@ -83,6 +83,9 @@ const pmFaqs = [
 
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/services/performance-marketing-services/",
+  },
   title: "Performance Marketing for B2B & SaaS | Performance Marketing Service",
   description: "Generate qualified B2B leads and maximize ROI with Axenra’s performance marketing services. We create data-driven paid campaigns that accelerate business growth.",
 };
@@ -134,7 +137,7 @@ export default function PerformanceMarketingPage() {
       data={
         {
           h1: "We help B2B and SaaS businesses build the most predictable pipeline",
-          para: "Ready to see why growth-focused teams trust ContentFlux to run their performance marketing? Here's what we bring to every engagement.",
+          para: "Ready to see why growth-focused teams trust Axenra to run their performance marketing? Here's what we bring to every engagement.",
           sub: [
             {
               h2: "B2B and SaaS specialists",

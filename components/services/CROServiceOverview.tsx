@@ -116,7 +116,7 @@ export default function CROServiceOverview({ badgeText, title, paragraphs, butto
             ) : (
               <>
                 <p>
-                Discover the methodology behind our clients' breakthrough results. ConvertFlux is a team of dedicated conversion strategists, UX researchers, and data scientists with a proven track record in delivering CRO services that directly lift revenue — not just vanity metrics.
+                Discover the methodology behind our clients' breakthrough results. Axenra is a team of dedicated conversion strategists, UX researchers, and data scientists with a proven track record in delivering CRO services that directly lift revenue — not just vanity metrics.
                 </p>
                 <p>
                   We are obsessed with understanding user behaviour. Our mission: to remove every obstacle between your visitor and your conversion goal — whether that's a form submission, a purchase, a call booked, or a trial started. We combine qualitative research, quantitative analysis, and behavioural psychology to craft optimisations that feel effortless to users.

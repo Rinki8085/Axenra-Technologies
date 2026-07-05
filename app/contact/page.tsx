@@ -154,7 +154,7 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <p className="text-white font-bold text-sm">Email Us</p>
-                  <p className="text-brand-cool-gray text-sm">axenratechnologies</p>
+                  <p className="text-brand-cool-gray text-sm">info@axenratechnologies.com</p>
                 </div>
               </div>
 

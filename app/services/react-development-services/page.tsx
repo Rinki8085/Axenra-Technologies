@@ -8,6 +8,9 @@ import ProcessList from "@/components/services/ProcessList";
 import StatsSection from "@/components/services/StatsSection";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/services/react-development-services/",
+  },
   title: "ReactJS Development Services | Expert React Development Company – Axenra Technologies",
   description: "Axenra Technologies is a leading ReactJS development company offering expert React front-end development, React web development, and React Native dev services. Hire React developers today and build blazing-fast web apps.",
   keywords: [

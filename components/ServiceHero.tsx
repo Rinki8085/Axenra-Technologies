@@ -95,7 +95,7 @@ export default function ServiceHero({ badgeText, title, description, formTitle }
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1 }}
-            className="text-5xl md:text-6xl lg:text-7xl font-black text-white font-orbitron leading-[1.1] tracking-tight mb-6"
+            className="text-3xl md:text-4xl lg:text-5xl font-black text-white font-orbitron leading-[1.1] tracking-tight mb-6"
           >
             {title}
           </motion.h1>

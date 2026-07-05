@@ -18,6 +18,10 @@ const orbitron = Orbitron({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://axenratechnologies.com"),
+  alternates: {
+    canonical: "/",
+  },
   title: "Axenra Technologies | B2B & SaaS Growth Marketing Services",
   description: "Accelerate your B2B and SaaS growth with Axenra Technologies. We help businesses generate high-quality leads, reduce CAC & scale revenue through growth marketing strategies.",
   verification: {

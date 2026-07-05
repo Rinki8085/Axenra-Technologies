@@ -73,6 +73,9 @@ export default function AppNavbar() {
             </div>
           </div>
 
+          <Link href="/case-studies/" className="text-brand-soft-white hover:text-brand-cyan-blue transition-colors font-medium text-base">
+            Case Studies
+          </Link>
           <Link href="/blog" className="text-brand-soft-white hover:text-brand-cyan-blue transition-colors font-medium text-base">
             Blog
           </Link>
@@ -148,6 +151,7 @@ export default function AppNavbar() {
                 </AnimatePresence>
               </div>
 
+              <Link href="/case-studies/" onClick={() => setIsMenuOpen(false)} className="text-white text-3xl font-bold">Case Studies</Link>
               <Link href="/blog" onClick={() => setIsMenuOpen(false)} className="text-white text-3xl font-bold">Blog</Link>
               <Link href="/contact" onClick={() => setIsMenuOpen(false)} className="text-white text-3xl font-bold">Contact</Link>
               

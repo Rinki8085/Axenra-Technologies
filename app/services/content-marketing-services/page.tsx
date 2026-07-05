@@ -7,11 +7,14 @@ import SimpleTextSection from "@/components/services/SimpleTextSection";
 import InteractiveFocusSection from "@/components/services/InteractiveFocusSection";
 
 export const metadata: Metadata = {
-  title: "Content Marketing Services | B2B Content Strategy Agency – Axenra Technologies",
+  alternates: {
+    canonical: "/services/content-marketing-services/",
+  },
+  title: "Content Marketing Services | Expert Content Writing – Axenra Technologies",
   description: "Axenra Technologies delivers data-driven content marketing strategies that rank, engage, and convert. Expert B2B content writing services, content strategy, and social media content marketing for global brands.",
   keywords: [
-    "content marketing services", "content marketing strategies", "content strategy",
-    "b2b content marketing strategy", "content writing services", "content marketing seo"
+    "content marketing services", "content marketing strategy", "b2b content marketing agency",
+    "b2b content writing services", "social media content marketing", "saas content marketing agency"
   ]
 };
 

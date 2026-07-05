@@ -9,6 +9,9 @@ import StatsSection from "@/components/services/StatsSection";
 import InteractiveFocusSection from "@/components/services/InteractiveFocusSection";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/services/email-marketing-services/",
+  },
   title: "Email Marketing & Automation Services | B2B Email Marketing Agency – Axenra Technologies",
   description: "Drive revenue with Axenra's full-service email marketing and automation solutions. From drip marketing campaigns to B2B email marketing strategy, we build workflows that convert. Get a free audit today.",
   keywords: [

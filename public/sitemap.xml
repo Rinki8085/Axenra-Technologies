@@ -2,64 +2,88 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
-    <loc>https://www.axenratechnologies.com/</loc>
+    <loc>https://axenratechnologies.com/</loc>
     <lastmod>2026-05-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.axenratechnologies.com/about</loc>
+    <loc>https://axenratechnologies.com/about/</loc>
     <lastmod>2026-05-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.axenratechnologies.com/contact</loc>
+    <loc>https://axenratechnologies.com/contact/</loc>
     <lastmod>2026-05-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.axenratechnologies.com/blog</loc>
+    <loc>https://axenratechnologies.com/blog/</loc>
     <lastmod>2026-05-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.axenratechnologies.com/services/seo-and-growth-services</loc>
+    <loc>https://axenratechnologies.com/services/seo-and-growth-services/</loc>
     <lastmod>2026-05-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.axenratechnologies.com/services/performance-marketing-services</loc>
+    <loc>https://axenratechnologies.com/services/performance-marketing-services/</loc>
     <lastmod>2026-05-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.axenratechnologies.com/services/conversion-rate-optimization-services</loc>
+    <loc>https://axenratechnologies.com/services/conversion-rate-optimization-services/</loc>
     <lastmod>2026-05-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.axenratechnologies.com/services/content-marketing-services</loc>
+    <loc>https://axenratechnologies.com/services/content-marketing-services/</loc>
     <lastmod>2026-05-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.axenratechnologies.com/services/email-marketing-services</loc>
+    <loc>https://axenratechnologies.com/services/email-marketing-services/</loc>
     <lastmod>2026-05-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.axenratechnologies.com/services/react-development-services</loc>
+    <loc>https://axenratechnologies.com/services/react-development-services/</loc>
     <lastmod>2026-05-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://axenratechnologies.com/case-studies/</loc>
+    <lastmod>2026-07-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://axenratechnologies.com/case-studies/lead-generation-framework/</loc>
+    <lastmod>2026-07-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://axenratechnologies.com/case-studies/beauty-cosmetics-digital-growth/</loc>
+    <lastmod>2026-07-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://axenratechnologies.com/case-studies/ecommerce-growth-strategy/</loc>
+    <lastmod>2026-07-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
 
 </urlset>

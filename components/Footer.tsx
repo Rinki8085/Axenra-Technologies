@@ -20,7 +20,7 @@ export default function AppFooter() {
               Performance-driven growth marketing agency helping B2B and SaaS companies generate consistent, qualified leads.
             </p>
             <div className="flex flex-col gap-4 mt-2">
-              <a href="mailto:hello@axenra.com" className="flex items-center gap-3 text-brand-cool-gray hover:text-brand-cyan-blue transition-colors">
+              <a href="mailto:info@axenratechnologies.com" className="flex items-center gap-3 text-brand-cool-gray hover:text-brand-cyan-blue transition-colors">
                 <Mail size={18} className="text-brand-cyan-blue" />
                 info@axenratechnologies.com
               </a>
@@ -30,7 +30,10 @@ export default function AppFooter() {
               </a> */}
               <div className="flex items-center gap-3 text-brand-cool-gray">
                 <MapPin size={18} className="text-brand-cyan-blue" />
-                Remote-First Agency
+                3rd Floor
+5PU3, Scheme No 54
+Vijaynagar, Indore
+Madhya Pradesh, India, 452010
               </div>
             </div>
           </div>
@@ -39,12 +42,12 @@ export default function AppFooter() {
           <div className="flex flex-col gap-6">
             <h4 className="text-white font-bold tracking-wider text-sm uppercase">Services</h4>
             <div className="flex flex-col gap-4">
-              <Link href="/services/performance-marketing" className="text-brand-cool-gray hover:text-brand-cyan-blue transition-colors">Performance Marketing</Link>
-              <Link href="/services/seo-and-growth" className="text-brand-cool-gray hover:text-brand-cyan-blue transition-colors">SEO & Growth Marketing</Link>
-              <Link href="/services/conversion-rate-optimization" className="text-brand-cool-gray hover:text-brand-cyan-blue transition-colors">Conversion Rate Optimization</Link>
-              <Link href="/services/content-marketing" className="text-brand-cool-gray hover:text-brand-cyan-blue transition-colors">Content Marketing</Link>
-              <Link href="/services/email-marketing" className="text-brand-cool-gray hover:text-brand-cyan-blue transition-colors">Email Marketing</Link>
-              <Link href="/services/react-development" className="text-brand-cool-gray hover:text-brand-cyan-blue transition-colors">React Development</Link>
+              <Link href="/services/performance-marketing-services/" className="text-brand-cool-gray hover:text-brand-cyan-blue transition-colors">Performance Marketing</Link>
+              <Link href="/services/seo-and-growth-services/" className="text-brand-cool-gray hover:text-brand-cyan-blue transition-colors">SEO & Growth Marketing</Link>
+              <Link href="/services/conversion-rate-optimization-services/" className="text-brand-cool-gray hover:text-brand-cyan-blue transition-colors">Conversion Rate Optimization</Link>
+              <Link href="/services/content-marketing-services/" className="text-brand-cool-gray hover:text-brand-cyan-blue transition-colors">Content Marketing</Link>
+              <Link href="/services/email-marketing-services/" className="text-brand-cool-gray hover:text-brand-cyan-blue transition-colors">Email Marketing</Link>
+              <Link href="/services/react-development-services/" className="text-brand-cool-gray hover:text-brand-cyan-blue transition-colors">React Development</Link>
             </div>
           </div>
 
@@ -54,7 +57,7 @@ export default function AppFooter() {
             <div className="flex flex-col gap-4">
               <Link href="/about" className="text-brand-cool-gray hover:text-brand-cyan-blue transition-colors">About Us</Link>
               <Link href="/contact" className="text-brand-cool-gray hover:text-brand-cyan-blue transition-colors">Our Process</Link>
-              <Link href="/contact" className="text-brand-cool-gray hover:text-brand-cyan-blue transition-colors">Case Studies</Link>
+              <Link href="/case-studies/" className="text-brand-cool-gray hover:text-brand-cyan-blue transition-colors">Case Studies</Link>
               <Link href="/blog" className="text-brand-cool-gray hover:text-brand-cyan-blue transition-colors">Blog</Link>
               <Link href="/contact" className="text-brand-cool-gray hover:text-brand-cyan-blue transition-colors">Careers</Link>
               <Link href="/contact" className="text-brand-cool-gray hover:text-brand-cyan-blue transition-colors">Contact</Link>

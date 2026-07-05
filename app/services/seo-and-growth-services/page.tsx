@@ -6,6 +6,9 @@ import BottomCTA from "@/components/home/BottomCTA";
 import ProcessList from "@/components/services/ProcessList";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/services/seo-and-growth-services/",
+  },
   title: "SEO & Growth Marketing Services | AI SEO Agency & GEO – Axenra Technologies",
   description: "Axenra Technologies is a full-service SEO marketing and growth marketing agency specialising in B2B SEO, SaaS SEO, e-commerce SEO, and AI-powered generative engine optimisation (GEO). Scale your organic growth today.",
   keywords: [

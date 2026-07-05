@@ -8,11 +8,14 @@ import StatsSection from "@/components/services/StatsSection";
 import InteractiveFocusSection from "@/components/services/InteractiveFocusSection";
 
 export const metadata: Metadata = {
-  title: "Conversion Rate Optimisation Services | CRO Agency – Axenra Technologies",
-  description: "Turn more of your existing traffic into paying customers with Axenra's expert conversion rate optimisation services. Landing page optimisation, A/B testing, B2B CRO, and full-funnel conversion strategy. Get a free audit.",
+  alternates: {
+    canonical: "/services/conversion-rate-optimization-services/",
+  },
+  title: "Conversion Rate Optimization Services | Axenra Technologies",
+  description: "Boost your website conversions with Axenra's professional CRO services. We use data-driven testing, user behavior analytics, and UX audits to scale revenue.",
   keywords: [
-    "conversion rate optimisation", "conversion optimization services", "landing page optimisation",
-    "b2b conversion rate optimization", "conversion rate marketing", "b2b saas marketing agency"
+    "conversion rate optimization services", "cro services", "website conversion rate optimization",
+    "cro optimization agency", "cro expert", "conversion rate audit"
   ]
 };
 
