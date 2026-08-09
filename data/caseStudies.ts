@@ -272,5 +272,85 @@ export const caseStudies: CaseStudy[] = [
       "Conversion Rate Optimization (CRO)",
       "Growth Strategy Consulting"
     ]
+  },
+  {
+    slug: "react-development-reno-fms",
+    clientName: "",
+    industry: "React Development",
+    title: "Building a Modular Enterprise Fleet Management System with React 18 & TypeScript",
+    summary: "How Axenra built RENO FMS, a high-performance fleet management system utilizing React 18, TypeScript, Redux Toolkit, and Socket.IO for real-time operations.",
+    metric: "Modular",
+    metricLabel: "Enterprise FMS",
+    clientProfile: "It is a leading provider of fleet management and vehicle leasing solutions. As their operations expanded, they needed a modern, real-time, and highly scalable Fleet Management System to coordinate vehicle leasing, operations, payments, and live GPS tracking. They engaged Axenra Technologies to architect and build a premium React 18 and TypeScript frontend that integrates seamlessly with their backend microservices, maps APIs, and real-time communication protocols.",
+    challenge: "The client faced complex requirements and development challenges:\n• The system had to interact with multiple independent backend microservices (authentication, vehicle status, payments, analytics) under one cohesive user interface.\n• Real-time vehicle location tracking needed to render smoothly on Google Maps and Leaflet without causing main-thread rendering bottlenecks.\n• Seamless bidirectional communication was required for live notifications, chats, and GPS updates.\n• The legacy development cycle lacked structured quality gates, resulting in frequent build failures and staging breaks.",
+    solution: "Axenra Technologies designed and engineered a modular React 18 + TypeScript frontend built on Vite, implementing a strict microservice-aligned architecture with isolated state slices via Redux Toolkit and optimized Socket.IO connections.",
+    strategyPillars: [
+      {
+        title: "Modular State Isolation",
+        desc: "Organized the project state per microservice to ensure clean separation of concerns and eliminate state contamination.",
+        initiatives: [
+          "Redux Toolkit slices mapped to independent backend microservices",
+          "Centralized Axios instance configuration with automatic JWT refresh",
+          "Strict folder structure separating shared and page-level assets/components",
+          "Dynamic routing mechanism using React Router v6 with dynamic locale awareness",
+          "TypeScript definitions for end-to-end type safety"
+        ]
+      },
+      {
+        title: "Real-Time Tracking & Map Engine",
+        desc: "Created a low-latency geospatial dashboard to track and coordinate vehicles globally.",
+        initiatives: [
+          "Socket.io-client implementation for real-time bidirectional communication",
+          "Google Maps & Leaflet integration for live coordinate rendering",
+          "Voice and video dispatch using Twilio Voice SDK and Jitsi SDK",
+          "Memoized computations with useMemo and useCallback to minimize map re-renders",
+          "Debounced API calls for search-heavy vehicle listings"
+        ]
+      },
+      {
+        title: "Quality Control & Client Performance",
+        desc: "Enforced automated coding standards and optimized performance for heavy data exports.",
+        initiatives: [
+          "Automated ESLint, Prettier, and Husky pre-commit hooks",
+          "Dynamic imports and lazy-loading of modules",
+          "Client-side PDF and Excel report generation using jsPDF and xlsx",
+          "Security measures including JWT token validation and HTTPS configuration",
+          "Dynamic language support using i18next"
+        ]
+      }
+    ],
+    execution: [
+      "React 18 & TypeScript Development",
+      "Redux Toolkit Integration",
+      "Vite Build System Setup",
+      "Socket.IO Integration",
+      "Google Maps & Leaflet Integration",
+      "jsPDF & xlsx Report Engine Integration"
+    ],
+    results: [
+      "Successfully delivered Enterprise Fleet Management System frontend using React 18, Vite, and TypeScript.",
+      "Established strict separation of concerns with isolated Redux slices, speeding up feature delivery.",
+      "Enabled real-time, low-latency vehicle tracking and chat communication via Socket.IO.",
+      "Implemented automated Husky gates, reducing staging build breaks to zero.",
+      "Optimized performance using React lazy loading and memoization, decreasing render lag on large datasets.",
+      "Created fully responsive interfaces integrated with internationalization (i18next)."
+    ],
+    whyWorked: [
+      "Isolated State Architecture: Mapping Redux slices directly to microservices allowed developers to work on features independently without fear of side effects.",
+      "Proactive Performance Optimization: Leveraging useMemo, useCallback, and dynamic module loading ensured the app remained fast even with hundreds of map pins updating in real-time."
+    ],
+    advantage: [
+      "React 18 & TypeScript",
+      "State Isolation (Redux)",
+      "Real-Time WebSockets",
+      "Geospatial Map Integration",
+      "Automated CI/CD Gates",
+      "Enterprise Architecture"
+    ],
+    testimonial: {
+      quote: "Axenra Technologies turned our complex microservices ecosystem into a fast, fluid, and robust React application. The real-time mapping and modular state management have transformed how our operations team coordinates fleet activities.",
+      author: "",
+      role: ""
+    }
   }
 ];
