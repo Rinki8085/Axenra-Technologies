@@ -274,7 +274,7 @@ export const caseStudies: CaseStudy[] = [
     ]
   },
   {
-    slug: "react-development-reno-fms",
+    slug: "react-development-fleet-management-system",
     clientName: "",
     industry: "React Development",
     title: "Building a Modular Enterprise Fleet Management System with React 18 & TypeScript",
