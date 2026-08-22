@@ -278,7 +278,7 @@ export const caseStudies: CaseStudy[] = [
     clientName: "",
     industry: "React Development",
     title: "Building a Modular Enterprise Fleet Management System with React 18 & TypeScript",
-    summary: "How Axenra built RENO FMS, a high-performance fleet management system utilizing React 18, TypeScript, Redux Toolkit, and Socket.IO for real-time operations.",
+    summary: "How Axenra built a high-performance fleet management system utilizing React 18, TypeScript, Redux Toolkit, and Socket.IO for real-time operations.",
     metric: "Modular",
     metricLabel: "Enterprise FMS",
     clientProfile: "It is a leading provider of fleet management and vehicle leasing solutions. As their operations expanded, they needed a modern, real-time, and highly scalable Fleet Management System to coordinate vehicle leasing, operations, payments, and live GPS tracking. They engaged Axenra Technologies to architect and build a premium React 18 and TypeScript frontend that integrates seamlessly with their backend microservices, maps APIs, and real-time communication protocols.",
