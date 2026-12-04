@@ -2,6 +2,49 @@ import { BlogPost } from "./types";
 
 export const blogPosts: BlogPost[] = [
   {
+    id: "dark-funnel-marketing-b2b-saas",
+    title: "Dark Funnel Marketing for B2B SaaS: How to Influence and Measure Demand You Can't See",
+    slug: "dark-funnel-marketing-b2b-saas",
+    excerpt: "Buyers research and shortlist vendors before they fill a form. Learn how dark funnel marketing works, how to influence it and how to measure it.",
+    category: "SaaS Marketing",
+    readTimeMin: 8,
+    author: {
+      name: "Axenra Technologies",
+      role: "Growth Strategist",
+    },
+    publishDate: "October 29, 2026",
+    thumbnailUrl: "/axenra-blog-2-dark-funnel-marketing-banner.png",
+    isFeatured: true,
+  },
+  {
+    id: "seo-for-ai-search-b2b-saas",
+    title: "SEO for AI Search: How B2B SaaS Brands Get Cited, Not Just Ranked",
+    slug: "seo-for-ai-search-b2b-saas",
+    excerpt: "Ranking is no longer enough. Learn how B2B SaaS brands earn AI citations with GEO, topical authority and a practical 60-day roadmap.",
+    category: "SEO Strategy",
+    readTimeMin: 7,
+    author: {
+      name: "Axenra Technologies",
+      role: "SEO Specialist",
+    },
+    publishDate: "October 29, 2026",
+    thumbnailUrl: "/axenra-blog-1-seo-for-ai-search-banner.png",
+  },
+  {
+    id: "difference-between-seo-geo-aeo",
+    title: "SEO vs GEO vs AEO in 2026: Key Differences Explained",
+    slug: "difference-between-seo-geo-aeo",
+    excerpt: "Learn the difference between SEO, GEO, and AEO in 2026. Discover how AI search, answer engines, and traditional SEO are reshaping digital marketing globally.",
+    category: "SEO Strategy",
+    readTimeMin: 7,
+    author: {
+      name: "Axenra Technologies",
+      role: "SEO Specialist",
+    },
+    publishDate: "May 24, 2026",
+    thumbnailUrl: "https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?q=80&w=2374&auto=format&fit=crop",
+  },
+  {
     id: "1",
     title: "The Ultimate Guide to B2B SaaS Growth in 2026",
     slug: "#",
@@ -14,7 +57,6 @@ export const blogPosts: BlogPost[] = [
     },
     publishDate: "May 15, 2026",
     thumbnailUrl: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2426&auto=format&fit=crop",
-    isFeatured: true,
   },
   {
     id: "2",
@@ -29,20 +71,6 @@ export const blogPosts: BlogPost[] = [
     },
     publishDate: "May 10, 2026",
     thumbnailUrl: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=2370&auto=format&fit=crop",
-  },
-  {
-    id: "3",
-    title: "SEO vs GEO vs AEO in 2026: Key Differences Explained",
-    slug: "difference-between-seo-geo-aeo",
-    excerpt: "Learn the difference between SEO, GEO, and AEO in 2026. Discover how AI search, answer engines, and traditional SEO are reshaping digital marketing globally.",
-    category: "SEO Strategy",
-    readTimeMin: 7,
-    author: {
-      name: "Axenra Technologies",
-      role: "SEO Specialist",
-    },
-    publishDate: "May 24, 2026",
-    thumbnailUrl: "https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?q=80&w=2374&auto=format&fit=crop",
   },
   {
     id: "4",

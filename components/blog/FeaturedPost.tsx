@@ -13,7 +13,7 @@ interface FeaturedPostProps {
 export default function FeaturedPost({ post }: FeaturedPostProps) {
   return (
     <section id="featured" className="py-12 container mx-auto px-6">
-      <motion.div 
+      <motion.div
         initial={{ opacity: 0, y: 30 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
@@ -69,7 +69,7 @@ export default function FeaturedPost({ post }: FeaturedPostProps) {
                 </div>
               </div>
 
-              <Link 
+              <Link
                 href={`/blog/${post.slug}`}
                 className="inline-flex items-center text-brand-cyan-blue font-semibold hover:text-brand-soft-white transition-colors"
               >

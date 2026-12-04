@@ -27,6 +27,28 @@ export const metadata: Metadata = {
   verification: {
     google: "eQp_h6Eh4K0PKpwZpDhJJRqV03rXsKmxZzYo8mQz2rE",
   },
+  openGraph: {
+    type: "website",
+    title: "Axenra Technologies | B2B & SaaS Growth Marketing",
+    description:
+      "Build your pipeline, generate qualified leads, and accelerate business growth with integrated digital marketing solutions.",
+    url: "https://axenratechnologies.com/",
+    images: [
+      {
+        url: "https://axenratechnologies.com/axenra-social-banner.jpg",
+        width: 1024,
+        height: 576,
+        alt: "Axenra Technologies - Technology That Builds. Marketing That Grows.",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Axenra Technologies | B2B & SaaS Growth Marketing",
+    description:
+      "Build your pipeline, generate qualified leads, and accelerate business growth with integrated digital marketing solutions.",
+    images: ["https://axenratechnologies.com/axenra-social-banner.jpg"],
+  },
 };
 
 export default function RootLayout({
